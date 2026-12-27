@@ -5,7 +5,6 @@
   <a href="https://iamertu.com"><img src="https://img.shields.io/badge/Portfolio-iamertu.com-111827?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/ertugrul-yaman-developer/"><img src="https://img.shields.io/badge/LinkedIn-ertugrul--yaman-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://medium.com/@ertugrulyaman99"><img src="https://img.shields.io/badge/Medium-@ertugrulyaman99-000000?style=flat-square&logo=medium&logoColor=white" alt="Medium" /></a>
-  <a href="https://ertora.com"><img src="https://img.shields.io/badge/Freelance-ertora.com-4F46E5?style=flat-square&logoColor=white" alt="Freelance" /></a>
 </p>
 
 ---
